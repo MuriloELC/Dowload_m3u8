@@ -1,4 +1,5 @@
 """
+homolog 
 Uso:
   python Baixa_m3u8.py --input urls.txt --outdir .\video
   # opcionalmente, se quiser forçar o Referer (normalmente desnecessário pois vem do portal):
